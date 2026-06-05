@@ -60,10 +60,7 @@ and ended with 3 portfolio projects + 3 job applications.
 ---
 
 ## Screenshots
-> _Add your Prompt A and Prompt B output screenshots here_
-
-![Prompt A Output](./promptA_output.png)
-![Prompt B Output](./promptB_output.png)
+<img width="2880" height="3332" alt="context_engineering_linkedin_post" src="https://github.com/user-attachments/assets/89dc3569-45b8-4166-a1e3-9d3dee050307" />
 
 ---
 
